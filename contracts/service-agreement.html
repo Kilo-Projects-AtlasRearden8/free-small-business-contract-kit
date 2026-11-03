@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Service Agreement</title>
+<style>
+  @page { margin: 2.5cm; size: auto; }
+  @media print {
+    .no-print { display: none !important; }
+    .page-break { page-break-before: always; }
+    body { font-size: 12pt; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.6;
+    color: #1a1a1a;
+    background: #fff;
+    max-width: 8.5in;
+    margin: 0 auto;
+    padding: 2.5cm;
+    font-size: 13pt;
+  }
+  h1 { text-align: center; font-size: 1.8rem; margin-bottom: 0.3em; font-weight: bold; }
+  h2 { font-size: 1.2rem; margin-top: 1.5em; margin-bottom: 0.5em; border-bottom: 1px solid #333; padding-bottom: 0.2em; }
+  h3 { font-size: 1.1rem; margin-top: 1em; margin-bottom: 0.4em; }
+  p { margin: 0.5em 0; }
+  ul, ol { margin: 0.5em 0; padding-left: 1.5em; }
+  li { margin: 0.3em 0; }
+  .header-block { margin-bottom: 1.5em; }
+  .party-block { margin-bottom: 1em; }
+  .label { font-weight: bold; }
+  .fillable { border-bottom: 1px solid #333; display: inline-block; min-width: 12em; padding: 0 0.2em; color: #333; }
+  .fillable:empty::before { content: attr(data-placeholder); color: #999; font-style: italic; }
+  table { width: 100%; border-collapse: collapse; margin: 1em 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #333; padding: 0.5em; text-align: left; vertical-align: top; }
+  th { background: #f0f0f0; font-weight: bold; }
+  .signature-block { margin-top: 3em; display: flex; gap: 4em; flex-wrap: wrap; }
+  .sig-column { flex: 1; min-width: 200px; }
+  .sig-line { border-bottom: 1px solid #333; height: 1.5em; margin: 0.5em 0; }
+  .disclaimer { margin-top: 2em; padding: 1em; border: 1px solid #ccc; background: #fafafa; font-size: 0.9rem; font-style: italic; }
+  .page-break { page-break-before: always; }
+  .no-print { text-align: center; margin: 1em 0; color: #666; font-size: 0.9rem; }
+  button.no-print { padding: 0.5em 1em; background: #333; color: #fff; border: none; border-radius: 4px; cursor: pointer; font-size: 1rem; }
+  button.no-print:hover { background: #555; }
+</style>
+</head>
+<body>
+<div class="no-print">
+  <button onclick="window.print()">Print / Save as PDF</button>
+</div>
+
+<h1>Service Agreement</h1>
+
+<p style="text-align:center; font-style:italic; margin-top:-0.5em; margin-bottom:1.5em;">
+  This Service Agreement (the "Agreement") is entered into on <span class="fillable" data-placeholder="DATE"></span>, by and between:
+</p>
+
+<div class="party-block">
+  <p><span class="label">Client:</span> <span class="fillable" data-placeholder="CLIENT NAME"></span></p>
+  <p><span class="fillable" data-placeholder="CLIENT ADDRESS"></span></p>
+  <p><span class="fillable" data-placeholder="CLIENT EMAIL"></span></p>
+  <p><span class="fillable" data-placeholder="CLIENT PHONE"></span></p>
+</div>
+
+<div class="party-block">
+  <p><span class="label">Provider:</span> <span class="fillable" data-placeholder="PROVIDER NAME"></span></p>
+  <p><span class="fillable" data-placeholder="PROVIDER ADDRESS"></span></p>
+  <p><span class="fillable" data-placeholder="PROVIDER EMAIL"></span></p>
+  <p><span class="fillable" data-placeholder="PROVIDER PHONE"></span></p>
+</div>
+
+<p style="text-align:center; font-style:italic;">(Collectively, the "Parties"; individually, a "Party").</p>
+
+<hr style="margin:1.5em 0; border:0; border-top:1px solid #333;">
+
+<h2>1. Services</h2>
+<p>Provider shall perform the services described in <strong>Exhibit A</strong> (the "Services") in a professional and workmanlike manner, consistent with industry standards.</p>
+
+<h2>2. Compensation</h2>
+<p>Client shall pay Provider <span class="fillable" data-placeholder="AMOUNT"></span> (<span class="fillable" data-placeholder="CURRENCY"></span>) as follows:</p>
+<ul>
+  <li><span class="fillable" data-placeholder="PAYMENT SCHEDULE, e.g., 50% upon signing, 50% upon completion"></span></li>
+  <li>Payment due within <span class="fillable" data-placeholder="NET TERMS, e.g., 15"></span> days of invoice</li>
+  <li>Late payments accrue interest at <span class="fillable" data-placeholder="INTEREST RATE"></span>% per month</li>
+</ul>
+
+<h2>3. Term and Termination</h2>
+<ul>
+  <li><strong>Term:</strong> This Agreement begins on <span class="fillable" data-placeholder="START DATE"></span> and continues until <span class="fillable" data-placeholder="END DATE / COMPLETION"></span>.</li>
+  <li><strong>Termination for Convenience:</strong> Either Party may terminate with <span class="fillable" data-placeholder="NOTICE PERIOD, e.g., 14"></span> days' written notice.</li>
+  <li><strong>Termination for Cause:</strong> Either Party may terminate immediately if the other Party materially breaches and fails to cure within <span class="fillable" data-placeholder="CURE PERIOD, e.g., 7"></span> days of notice.</li>
+  <li><strong>Effect of Termination:</strong> Client pays for Services rendered through termination date.</li>
+</ul>
+
+<h2>4. Intellectual Property</h2>
+<ul>
+  <li><strong>Pre-existing IP:</strong> Each Party retains ownership of its pre-existing intellectual property.</li>
+  <li><strong>Work Product:</strong> All deliverables, work product, and inventions created under this Agreement are <strong>work made for hire</strong> owned by Client. To the extent not work made for hire, Provider assigns all rights to Client.</li>
+  <li><strong>Provider Tools:</strong> Provider retains ownership of its tools, methods, and know-how.</li>
+</ul>
+
+<h2>5. Confidentiality</h2>
+<p>Each Party shall protect the other's Confidential Information (non-public business, technical, financial information) with at least reasonable care, use it only for this Agreement, and not disclose it except to employees/contractors with a need to know who are bound by similar obligations. Exceptions: publicly known, independently developed, or required by law.</p>
+
+<h2>6. Warranties and Disclaimers</h2>
+<ul>
+  <li>Provider warrants Services will be performed professionally.</li>
+  <li><strong>NO OTHER WARRANTIES:</strong> EXCEPT AS EXPRESSLY STATED, SERVICES ARE PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND.</li>
+</ul>
+
+<h2>7. Limitation of Liability</h2>
+<ul>
+  <li>Neither Party liable for indirect, incidental, special, or consequential damages.</li>
+  <li>Provider's total liability limited to fees paid under this Agreement.</li>
+  <li>Exceptions: confidentiality breaches, IP infringement, gross negligence, willful misconduct.</li>
+</ul>
+
+<h2>8. Indemnification</h2>
+<p>Provider indemnifies Client against claims arising from Provider's negligence or IP infringement. Client indemnifies Provider against claims arising from Client-provided content or materials.</p>
+
+<h2>9. Independent Contractor</h2>
+<p>Provider is an independent contractor. No employment, partnership, or agency relationship is created. Provider controls how Services are performed; Client controls only results.</p>
+
+<h2>10. General</h2>
+<ul>
+  <li><strong>Governing Law:</strong> <span class="fillable" data-placeholder="STATE/COUNTRY"></span> law.</li>
+  <li><strong>Dispute Resolution:</strong> <span class="fillable" data-placeholder="MEDIATION/ARBITRATION/LITIGATION"></span> in <span class="fillable" data-placeholder="VENUE"></span>.</li>
+  <li><strong>Entire Agreement:</strong> This Agreement supersedes all prior agreements.</li>
+  <li><strong>Amendments:</strong> Only in writing signed by both Parties.</li>
+  <li><strong>Severability:</strong> If any provision is unenforceable, the rest remains effective.</li>
+  <li><strong>Force Majeure:</strong> Neither Party liable for delays beyond reasonable control.</li>
+  <li><strong>Notices:</strong> Via email to addresses above; effective on receipt.</li>
+</ul>
+
+<div class="signature-block">
+  <div class="sig-column">
+    <p><strong>CLIENT</strong></p>
+    <p class="sig-line"></p>
+    <p>Signature: ___________________________</p>
+    <p>Name: <span class="fillable" data-placeholder="CLIENT NAME"></span></p>
+    <p>Title: <span class="fillable" data-placeholder="CLIENT TITLE"></span></p>
+    <p>Date: <span class="fillable" data-placeholder="DATE"></span></p>
+  </div>
+  <div class="sig-column">
+    <p><strong>PROVIDER</strong></p>
+    <p class="sig-line"></p>
+    <p>Signature: ___________________________</p>
+    <p>Name: <span class="fillable" data-placeholder="PROVIDER NAME"></span></p>
+    <p>Title: <span class="fillable" data-placeholder="PROVIDER TITLE"></span></p>
+    <p>Date: <span class="fillable" data-placeholder="DATE"></span></p>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<h2>Exhibit A — Scope of Services</h2>
+<table>
+  <thead>
+    <tr>
+      <th style="width:5%">Item</th>
+      <th style="width:40%">Description</th>
+      <th style="width:30%">Deliverable</th>
+      <th style="width:25%">Due Date</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>1</td><td><span class="fillable" data-placeholder="SERVICE 1 DESCRIPTION"></span></td><td><span class="fillable" data-placeholder="DELIVERABLE 1"></span></td><td><span class="fillable" data-placeholder="DATE 1"></span></td></tr>
+    <tr><td>2</td><td><span class="fillable" data-placeholder="SERVICE 2 DESCRIPTION"></span></td><td><span class="fillable" data-placeholder="DELIVERABLE 2"></span></td><td><span class="fillable" data-placeholder="DATE 2"></span></td></tr>
+    <tr><td>3</td><td><span class="fillable" data-placeholder="SERVICE 3 DESCRIPTION"></span></td><td><span class="fillable" data-placeholder="DELIVERABLE 3"></span></td><td><span class="fillable" data-placeholder="DATE 3"></span></td></tr>
+    <tr><td>4</td><td><span class="fillable" data-placeholder="SERVICE 4 DESCRIPTION"></span></td><td><span class="fillable" data-placeholder="DELIVERABLE 4"></span></td><td><span class="fillable" data-placeholder="DATE 4"></span></td></tr>
+    <tr><td>5</td><td><span class="fillable" data-placeholder="SERVICE 5 DESCRIPTION"></span></td><td><span class="fillable" data-placeholder="DELIVERABLE 5"></span></td><td><span class="fillable" data-placeholder="DATE 5"></span></td></tr>
+  </tbody>
+</table>
+<p style="font-style:italic; color:#666;">*Add rows as needed.</p>
+
+<div class="disclaimer">
+  <strong>Disclaimer:</strong> This template is for educational purposes only and does not constitute legal advice. Consult a qualified attorney for your specific situation.
+</div>
+
+<div class="no-print" style="margin-top:2em; font-size:0.85rem; color:#888; text-align:center;">
+  &copy; 2026 Asdale Dynamics, LLC — MIT License — <a href="https://dylanasdale.github.io" style="color:#888;">dylanasdale.github.io</a>
+</div>
+</body>
+</html>

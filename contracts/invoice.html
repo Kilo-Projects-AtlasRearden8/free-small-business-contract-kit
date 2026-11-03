@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Invoice</title>
+<style>
+  @page { margin: 2cm; size: auto; }
+  @media print {
+    .no-print { display: none !important; }
+    body { font-size: 12pt; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.5;
+    color: #1a1a1a;
+    background: #fff;
+    max-width: 8.5in;
+    margin: 0 auto;
+    padding: 2cm;
+    font-size: 13pt;
+  }
+  h1 { text-align: center; font-size: 2rem; margin-bottom: 0.2em; font-weight: bold; letter-spacing: 0.05em; }
+  h2 { font-size: 1.15rem; margin-top: 1.3em; margin-bottom: 0.4em; border-bottom: 2px solid #333; padding-bottom: 0.15em; }
+  h3 { font-size: 1.05rem; margin-top: 1em; margin-bottom: 0.3em; }
+  p { margin: 0.4em 0; }
+  .header-row { display: flex; justify-content: space-between; margin-bottom: 1em; flex-wrap: wrap; gap: 1em; }
+  .header-block { flex: 1; min-width: 200px; }
+  .label { font-weight: bold; }
+  .fillable { border-bottom: 1px solid #333; display: inline-block; min-width: 10em; padding: 0 0.2em; color: #333; }
+  .fillable:empty::before { content: attr(data-placeholder); color: #999; font-style: italic; }
+  .address-block { white-space: pre-line; line-height: 1.6; }
+  table { width: 100%; border-collapse: collapse; margin: 1em 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #333; padding: 0.5em; text-align: left; vertical-align: top; }
+  th { background: #f0f0f0; font-weight: bold; }
+  td.num { text-align: right; }
+  td.center { text-align: center; }
+  .totals { margin-top: 1em; margin-left: auto; width: 300px; }
+  .totals table { width: 100%; }
+  .totals td { border: none; border-bottom: 1px solid #ddd; padding: 0.3em 0.5em; }
+  .totals .total-row { border-top: 2px solid #333; font-weight: bold; font-size: 1.1rem; }
+  .totals .label { text-align: right; padding-right: 1em; }
+  .terms { margin-top: 1.5em; }
+  .terms ul { margin: 0.5em 0; padding-left: 1.5em; }
+  .terms li { margin: 0.3em 0; }
+  .bank-details { margin-left: 1.5em; font-size: 0.95rem; }
+  .bank-details p { margin: 0.2em 0; }
+  .sig-line { border-bottom: 1px solid #333; display: inline-block; width: 18em; margin: 0.5em 0; }
+  .notes { margin-top: 1.5em; padding: 1em; border: 1px solid #ddd; background: #fafafa; white-space: pre-line; }
+  .disclaimer { margin-top: 2em; padding: 1em; border: 1px solid #ccc; background: #fafafa; font-size: 0.9rem; font-style: italic; }
+  .no-print { text-align: center; margin: 1em 0; color: #666; font-size: 0.9rem; }
+  button.no-print { padding: 0.5em 1em; background: #333; color: #fff; border: none; border-radius: 4px; cursor: pointer; font-size: 1rem; }
+  button.no-print:hover { background: #555; }
+</style>
+</head>
+<body>
+<div class="no-print">
+  <button onclick="window.print()">Print / Save as PDF</button>
+</div>
+
+<h1>Invoice</h1>
+
+<div class="header-row">
+  <div class="header-block">
+    <p><span class="label">Invoice #:</span> <span class="fillable" data-placeholder="INVOICE NUMBER"></span></p>
+    <p><span class="label">Date:</span> <span class="fillable" data-placeholder="INVOICE DATE"></span></p>
+    <p><span class="label">Due Date:</span> <span class="fillable" data-placeholder="DUE DATE"></span></p>
+  </div>
+</div>
+
+<h2>From (Provider)</h2>
+<div class="address-block">
+<span class="fillable" data-placeholder="PROVIDER NAME"></span>
+<span class="fillable" data-placeholder="PROVIDER ADDRESS"></span>
+<span class="fillable" data-placeholder="PROVIDER EMAIL"></span>
+<span class="fillable" data-placeholder="PROVIDER PHONE"></span>
+<span class="fillable" data-placeholder="PROVIDER TAX ID / EIN"></span>
+</div>
+
+<h2>Bill To (Client)</h2>
+<div class="address-block">
+<span class="fillable" data-placeholder="CLIENT NAME"></span>
+<span class="fillable" data-placeholder="CLIENT ADDRESS"></span>
+<span class="fillable" data-placeholder="CLIENT EMAIL"></span>
+<span class="fillable" data-placeholder="CLIENT PHONE"></span>
+</div>
+
+<h2>Line Items</h2>
+<table>
+  <thead>
+    <tr>
+      <th style="width:5%">#</th>
+      <th style="width:45%">Description</th>
+      <th style="width:10%" class="center">Qty</th>
+      <th style="width:20%" class="num">Unit Price</th>
+      <th style="width:20%" class="num">Amount</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td class="center">1</td><td><span class="fillable" data-placeholder="ITEM 1 DESCRIPTION"></span></td><td class="center"><span class="fillable" data-placeholder="QTY 1"></span></td><td class="num"><span class="fillable" data-placeholder="UNIT PRICE 1"></span></td><td class="num"><span class="fillable" data-placeholder="AMOUNT 1"></span></td></tr>
+    <tr><td class="center">2</td><td><span class="fillable" data-placeholder="ITEM 2 DESCRIPTION"></span></td><td class="center"><span class="fillable" data-placeholder="QTY 2"></span></td><td class="num"><span class="fillable" data-placeholder="UNIT PRICE 2"></span></td><td class="num"><span class="fillable" data-placeholder="AMOUNT 2"></span></td></tr>
+    <tr><td class="center">3</td><td><span class="fillable" data-placeholder="ITEM 3 DESCRIPTION"></span></td><td class="center"><span class="fillable" data-placeholder="QTY 3"></span></td><td class="num"><span class="fillable" data-placeholder="UNIT PRICE 3"></span></td><td class="num"><span class="fillable" data-placeholder="AMOUNT 3"></span></td></tr>
+    <tr><td class="center">4</td><td><span class="fillable" data-placeholder="ITEM 4 DESCRIPTION"></span></td><td class="center"><span class="fillable" data-placeholder="QTY 4"></span></td><td class="num"><span class="fillable" data-placeholder="UNIT PRICE 4"></span></td><td class="num"><span class="fillable" data-placeholder="AMOUNT 4"></span></td></tr>
+    <tr><td class="center">5</td><td><span class="fillable" data-placeholder="ITEM 5 DESCRIPTION"></span></td><td class="center"><span class="fillable" data-placeholder="QTY 5"></span></td><td class="num"><span class="fillable" data-placeholder="UNIT PRICE 5"></span></td><td class="num"><span class="fillable" data-placeholder="AMOUNT 5"></span></td></tr>
+  </tbody>
+</table>
+<p style="font-style:italic; color:#666; font-size:0.9rem;">*Add rows as needed.</p>
+
+<div class="totals">
+  <table>
+    <tr><td class="label">Subtotal:</td><td class="num"><span class="fillable" data-placeholder="SUBTOTAL"></span></td></tr>
+    <tr><td class="label">Tax (<span class="fillable" data-placeholder="TAX RATE"></span>%):</td><td class="num"><span class="fillable" data-placeholder="TAX AMOUNT"></span></td></tr>
+    <tr><td class="label">Discount:</td><td class="num"><span class="fillable" data-placeholder="DISCOUNT"></span></td></tr>
+    <tr class="total-row"><td class="label">Total Due:</td><td class="num"><span class="fillable" data-placeholder="TOTAL DUE"></span></td></tr>
+  </table>
+</div>
+
+<h2>Payment Terms</h2>
+<div class="terms">
+  <ul>
+    <li><strong>Payment Due:</strong> <span class="fillable" data-placeholder="NET TERMS, e.g., Net 15"></span> days from invoice date</li>
+    <li><strong>Accepted Methods:</strong> <span class="fillable" data-placeholder="PAYMENT METHODS, e.g., Bank Transfer, Check, PayPal"></span></li>
+    <li><strong>Bank Details:</strong>
+      <div class="bank-details">
+        <p>Bank: <span class="fillable" data-placeholder="BANK NAME"></span></p>
+        <p>Account: <span class="fillable" data-placeholder="ACCOUNT NUMBER"></span></p>
+        <p>Routing: <span class="fillable" data-placeholder="ROUTING NUMBER"></span></p>
+        <p>SWIFT/IBAN: <span class="fillable" data-placeholder="SWIFT/IBAN"></span></p>
+      </div>
+    </li>
+    <li><strong>Late Fee:</strong> <span class="fillable" data-placeholder="LATE FEE %"></span>% per month after due date</li>
+  </ul>
+</div>
+
+<h2>Notes</h2>
+<div class="notes"><span class="fillable" data-placeholder="ADDITIONAL NOTES, e.g., Thank you for your business!"></span></div>
+
+<p style="margin-top:2em;"><strong>Provider Signature:</strong> <span class="sig-line"></span></p>
+<p>Date: <span class="fillable" data-placeholder="DATE"></span></p>
+
+<div class="disclaimer">
+  <strong>Disclaimer:</strong> This template is for educational purposes only and does not constitute legal or tax advice. Consult a qualified professional for your specific situation.
+</div>
+
+<div class="no-print" style="margin-top:2em; font-size:0.85rem; color:#888; text-align:center;">
+  &copy; 2026 Asdale Dynamics, LLC — MIT License — <a href="https://dylanasdale.github.io" style="color:#888;">dylanasdale.github.io</a>
+</div>
+</body>
+</html>

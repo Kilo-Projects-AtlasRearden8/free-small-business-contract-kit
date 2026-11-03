@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Non-Disclosure Agreement (NDA)</title>
+<style>
+  @page { margin: 2.5cm; size: auto; }
+  @media print {
+    .no-print { display: none !important; }
+    body { font-size: 12pt; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.6;
+    color: #1a1a1a;
+    background: #fff;
+    max-width: 8.5in;
+    margin: 0 auto;
+    padding: 2.5cm;
+    font-size: 13pt;
+  }
+  h1 { text-align: center; font-size: 1.7rem; margin-bottom: 0.3em; font-weight: bold; }
+  h2 { font-size: 1.2rem; margin-top: 1.5em; margin-bottom: 0.5em; border-bottom: 1px solid #333; padding-bottom: 0.2em; }
+  h3 { font-size: 1.1rem; margin-top: 1em; margin-bottom: 0.4em; }
+  p { margin: 0.5em 0; }
+  ul, ol { margin: 0.5em 0; padding-left: 1.5em; }
+  li { margin: 0.3em 0; }
+  .party-block { margin-bottom: 1em; }
+  .label { font-weight: bold; }
+  .fillable { border-bottom: 1px solid #333; display: inline-block; min-width: 12em; padding: 0 0.2em; color: #333; }
+  .fillable:empty::before { content: attr(data-placeholder); color: #999; font-style: italic; }
+  .signature-block { margin-top: 3em; display: flex; gap: 4em; flex-wrap: wrap; }
+  .sig-column { flex: 1; min-width: 200px; }
+  .sig-line { border-bottom: 1px solid #333; height: 1.5em; margin: 0.5em 0; }
+  .disclaimer { margin-top: 2em; padding: 1em; border: 1px solid #ccc; background: #fafafa; font-size: 0.9rem; font-style: italic; }
+  .no-print { text-align: center; margin: 1em 0; color: #666; font-size: 0.9rem; }
+  button.no-print { padding: 0.5em 1em; background: #333; color: #fff; border: none; border-radius: 4px; cursor: pointer; font-size: 1rem; }
+  button.no-print:hover { background: #555; }
+</style>
+</head>
+<body>
+<div class="no-print">
+  <button onclick="window.print()">Print / Save as PDF</button>
+</div>
+
+<h1>Non-Disclosure Agreement (NDA)</h1>
+
+<p style="text-align:center; font-style:italic; margin-top:-0.5em; margin-bottom:1.5em;">
+  This Non-Disclosure Agreement (the "Agreement") is entered into on <span class="fillable" data-placeholder="DATE"></span>, by and between:
+</p>
+
+<div class="party-block">
+  <p><span class="label">Disclosing Party:</span> <span class="fillable" data-placeholder="DISCLOSING PARTY NAME"></span></p>
+  <p><span class="fillable" data-placeholder="DISCLOSING PARTY ADDRESS"></span></p>
+  <p><span class="fillable" data-placeholder="DISCLOSING PARTY EMAIL"></span></p>
+</div>
+
+<div class="party-block">
+  <p><span class="label">Receiving Party:</span> <span class="fillable" data-placeholder="RECEIVING PARTY NAME"></span></p>
+  <p><span class="fillable" data-placeholder="RECEIVING PARTY ADDRESS"></span></p>
+  <p><span class="fillable" data-placeholder="RECEIVING PARTY EMAIL"></span></p>
+</div>
+
+<p style="text-align:center; font-style:italic;">(Collectively, the "Parties"; individually, a "Party").</p>
+
+<hr style="margin:1.5em 0; border:0; border-top:1px solid #333;">
+
+<h2>1. Purpose</h2>
+<p>The Parties wish to explore a potential business relationship (<span class="fillable" data-placeholder="PURPOSE DESCRIPTION"></span>) and may disclose confidential information to each other.</p>
+
+<h2>2. Definition of Confidential Information</h2>
+<p>"Confidential Information" means any non-public information disclosed by either Party, whether oral, written, electronic, or visual, including but not limited to: trade secrets, business plans, financial data, customer lists, technical data, designs, processes, marketing strategies, and any information marked "Confidential" or that a reasonable person would understand to be confidential.</p>
+
+<p><strong>Exclusions:</strong> Confidential Information does not include information that:</p>
+<ul>
+  <li>Is or becomes publicly known through no fault of Receiving Party</li>
+  <li>Was known to Receiving Party prior to disclosure</li>
+  <li>Is independently developed by Receiving Party without use of Confidential Information</li>
+  <li>Is rightfully received from a third party without restriction</li>
+  <li>Is required to be disclosed by law or court order (with prior notice to Disclosing Party)</li>
+</ul>
+
+<h2>3. Obligations of Receiving Party</h2>
+<p>Receiving Party shall:</p>
+<ul>
+  <li>Hold Confidential Information in strict confidence (at least reasonable care)</li>
+  <li>Use Confidential Information only for the Purpose</li>
+  <li>Disclose only to employees, contractors, or agents with a need to know who are bound by written confidentiality obligations no less protective than this Agreement</li>
+  <li>Not copy, reverse engineer, decompile, or disassemble Confidential Information</li>
+  <li>Notify Disclosing Party promptly of any unauthorized disclosure or use</li>
+</ul>
+
+<h2>4. Term</h2>
+<ul>
+  <li><strong>Agreement Term:</strong> This Agreement remains in effect for <span class="fillable" data-placeholder="TERM, e.g., 2"></span> years from the Effective Date.</li>
+  <li><strong>Confidentiality Survival:</strong> Confidentiality obligations survive for <span class="fillable" data-placeholder="SURVIVAL PERIOD, e.g., 5"></span> years after termination (or indefinitely for trade secrets).</li>
+</ul>
+
+<h2>5. Return or Destruction</h2>
+<p>Upon Disclosing Party's request or termination, Receiving Party shall promptly return or destroy all Confidential Information and certify compliance in writing.</p>
+
+<h2>6. No License</h2>
+<p>Nothing in this Agreement grants any license or right to Confidential Information except as expressly stated.</p>
+
+<h2>7. Remedies</h2>
+<p>Disclosing Party may seek injunctive relief and/or damages for any breach, as monetary damages may be insufficient. Receiving Party waives any requirement for Disclosing Party to post a bond.</p>
+
+<h2>8. General</h2>
+<ul>
+  <li><strong>Governing Law:</strong> <span class="fillable" data-placeholder="STATE/COUNTRY"></span> law.</li>
+  <li><strong>Dispute Resolution:</strong> <span class="fillable" data-placeholder="MEDIATION/ARBITRATION/LITIGATION"></span> in <span class="fillable" data-placeholder="VENUE"></span>.</li>
+  <li><strong>Entire Agreement:</strong> Supersedes all prior agreements on this subject.</li>
+  <li><strong>Amendments:</strong> Only in writing signed by both Parties.</li>
+  <li><strong>Severability:</strong> If any provision is unenforceable, the rest remains effective.</li>
+  <li><strong>Assignment:</strong> Neither Party may assign without prior written consent.</li>
+  <li><strong>Notices:</strong> Via email to addresses above; effective on receipt.</li>
+</ul>
+
+<div class="signature-block">
+  <div class="sig-column">
+    <p><strong>DISCLOSING PARTY</strong></p>
+    <p class="sig-line"></p>
+    <p>Signature: ___________________________</p>
+    <p>Name: <span class="fillable" data-placeholder="DISCLOSING PARTY NAME"></span></p>
+    <p>Title: <span class="fillable" data-placeholder="DISCLOSING PARTY TITLE"></span></p>
+    <p>Date: <span class="fillable" data-placeholder="DATE"></span></p>
+  </div>
+  <div class="sig-column">
+    <p><strong>RECEIVING PARTY</strong></p>
+    <p class="sig-line"></p>
+    <p>Signature: ___________________________</p>
+    <p>Name: <span class="fillable" data-placeholder="RECEIVING PARTY NAME"></span></p>
+    <p>Title: <span class="fillable" data-placeholder="RECEIVING PARTY TITLE"></span></p>
+    <p>Date: <span class="fillable" data-placeholder="DATE"></span></p>
+  </div>
+</div>
+
+<div class="disclaimer">
+  <strong>Disclaimer:</strong> This template is for educational purposes only and does not constitute legal advice. Consult a qualified attorney for your specific situation.
+</div>
+
+<div class="no-print" style="margin-top:2em; font-size:0.85rem; color:#888; text-align:center;">
+  &copy; 2026 Asdale Dynamics, LLC — MIT License — <a href="https://dylanasdale.github.io" style="color:#888;">dylanasdale.github.io</a>
+</div>
+</body>
+</html>

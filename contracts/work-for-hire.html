@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Work-for-Hire Agreement</title>
+<style>
+  @page { margin: 2.5cm; size: auto; }
+  @media print {
+    .no-print { display: none !important; }
+    .page-break { page-break-before: always; }
+    body { font-size: 12pt; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.6;
+    color: #1a1a1a;
+    background: #fff;
+    max-width: 8.5in;
+    margin: 0 auto;
+    padding: 2.5cm;
+    font-size: 13pt;
+  }
+  h1 { text-align: center; font-size: 1.7rem; margin-bottom: 0.3em; font-weight: bold; }
+  h2 { font-size: 1.2rem; margin-top: 1.5em; margin-bottom: 0.5em; border-bottom: 1px solid #333; padding-bottom: 0.2em; }
+  h3 { font-size: 1.1rem; margin-top: 1em; margin-bottom: 0.4em; }
+  p { margin: 0.5em 0; }
+  ul, ol { margin: 0.5em 0; padding-left: 1.5em; }
+  li { margin: 0.3em 0; }
+  .party-block { margin-bottom: 1em; }
+  .label { font-weight: bold; }
+  .fillable { border-bottom: 1px solid #333; display: inline-block; min-width: 12em; padding: 0 0.2em; color: #333; }
+  .fillable:empty::before { content: attr(data-placeholder); color: #999; font-style: italic; }
+  table { width: 100%; border-collapse: collapse; margin: 1em 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #333; padding: 0.5em; text-align: left; vertical-align: top; }
+  th { background: #f0f0f0; font-weight: bold; }
+  .signature-block { margin-top: 3em; display: flex; gap: 4em; flex-wrap: wrap; }
+  .sig-column { flex: 1; min-width: 200px; }
+  .sig-line { border-bottom: 1px solid #333; height: 1.5em; margin: 0.5em 0; }
+  .disclaimer { margin-top: 2em; padding: 1em; border: 1px solid #ccc; background: #fafafa; font-size: 0.9rem; font-style: italic; }
+  .page-break { page-break-before: always; }
+  .no-print { text-align: center; margin: 1em 0; color: #666; font-size: 0.9rem; }
+  button.no-print { padding: 0.5em 1em; background: #333; color: #fff; border: none; border-radius: 4px; cursor: pointer; font-size: 1rem; }
+  button.no-print:hover { background: #555; }
+</style>
+</head>
+<body>
+<div class="no-print">
+  <button onclick="window.print()">Print / Save as PDF</button>
+</div>
+
+<h1>Work-for-Hire Agreement</h1>
+
+<p style="text-align:center; font-style:italic; margin-top:-0.5em; margin-bottom:1.5em;">
+  This Work-for-Hire Agreement (the "Agreement") is entered into on <span class="fillable" data-placeholder="DATE"></span>, by and between:
+</p>
+
+<div class="party-block">
+  <p><span class="label">Company:</span> <span class="fillable" data-placeholder="COMPANY NAME"></span></p>
+  <p><span class="fillable" data-placeholder="COMPANY ADDRESS"></span></p>
+  <p><span class="fillable" data-placeholder="COMPANY EMAIL"></span></p>
+</div>
+
+<div class="party-block">
+  <p><span class="label">Contractor:</span> <span class="fillable" data-placeholder="CONTRACTOR NAME"></span></p>
+  <p><span class="fillable" data-placeholder="CONTRACTOR ADDRESS"></span></p>
+  <p><span class="fillable" data-placeholder="CONTRACTOR EMAIL"></span></p>
+</div>
+
+<p style="text-align:center; font-style:italic;">(Collectively, the "Parties"; individually, a "Party").</p>
+
+<hr style="margin:1.5em 0; border:0; border-top:1px solid #333;">
+
+<h2>1. Engagement</h2>
+<p>Company engages Contractor to perform the services described in <strong>Exhibit A</strong> (the "Work") as an independent contractor. Contractor accepts engagement on the terms herein.</p>
+
+<h2>2. Work Made for Hire / IP Assignment</h2>
+<ul>
+  <li><strong>Work Made for Hire:</strong> The Work is specially ordered/commissioned by Company and falls within a category of works eligible for "work made for hire" status under copyright law (17 U.S.C. § 101). Company is the author and owner of all copyright in the Work.</li>
+  <li><strong>Assignment:</strong> To the extent any portion of the Work does not qualify as work made for hire, Contractor hereby irrevocably assigns to Company all right, title, and interest worldwide in and to the Work, including all copyrights, patents, trade secrets, and other intellectual property rights, together with all rights to register, enforce, and commercialize.</li>
+  <li><strong>Moral Rights:</strong> Contractor waives all moral rights and droits moraux in the Work to the fullest extent permitted by law.</li>
+  <li><strong>Prior Inventions:</strong> Contractor discloses no prior inventions relevant to this engagement. Any pre-existing materials incorporated require Company's prior written approval and are licensed non-exclusively to Company.</li>
+</ul>
+
+<h2>3. Deliverables and Acceptance</h2>
+<ul>
+  <li>Contractor shall deliver the Work per the schedule in Exhibit A.</li>
+  <li>Company has <span class="fillable" data-placeholder="ACCEPTANCE PERIOD, e.g., 10"></span> business days to review each deliverable. Failure to object constitutes acceptance.</li>
+  <li>Contractor shall correct non-conforming Work at no additional charge.</li>
+</ul>
+
+<h2>4. Compensation</h2>
+<ul>
+  <li><strong>Fee:</strong> <span class="fillable" data-placeholder="TOTAL FEE"></span> (<span class="fillable" data-placeholder="CURRENCY"></span>) <span class="fillable" data-placeholder="FEE STRUCTURE, e.g., fixed fee / hourly rate of $X"></span>.</li>
+  <li><strong>Payment Schedule:</strong> <span class="fillable" data-placeholder="PAYMENT SCHEDULE, e.g., 50% on signing, 50% on final delivery"></span>.</li>
+  <li><strong>Expenses:</strong> <span class="fillable" data-placeholder="EXPENSE POLICY, e.g., Pre-approved expenses reimbursed with receipts"></span>.</li>
+  <li><strong>Invoicing:</strong> Contractor invoices per schedule; payment due within <span class="fillable" data-placeholder="NET TERMS, e.g., 15"></span> days.</li>
+</ul>
+
+<h2>5. Term and Termination</h2>
+<ul>
+  <li><strong>Term:</strong> Effective <span class="fillable" data-placeholder="START DATE"></span> through <span class="fillable" data-placeholder="END DATE / COMPLETION"></span>.</li>
+  <li><strong>Termination for Convenience:</strong> Company may terminate at any time with <span class="fillable" data-placeholder="NOTICE PERIOD, e.g., 5"></span> days' written notice; Contractor paid for Work completed.</li>
+  <li><strong>Termination for Cause:</strong> Either Party may terminate for material breach uncured after <span class="fillable" data-placeholder="CURE PERIOD, e.g., 5"></span> days' notice.</li>
+  <li><strong>Effect of Termination:</strong> Contractor delivers all Work product; Company pays for accepted Work.</li>
+</ul>
+
+<h2>6. Representations and Warranties</h2>
+<p>Contractor represents and warrants that:</p>
+<ul>
+  <li>Contractor has full authority to enter this Agreement.</li>
+  <li>The Work is original, does not infringe third-party rights, and contains no third-party content without proper licenses.</li>
+  <li>Contractor will comply with all applicable laws.</li>
+</ul>
+
+<h2>7. Confidentiality</h2>
+<p>Contractor shall protect Company's Confidential Information (non-public business, technical, financial data) with reasonable care, use only for the Work, and not disclose except to subcontractors bound by written confidentiality obligations. Exceptions: publicly known, independently developed, or required by law. Obligations survive <span class="fillable" data-placeholder="CONFIDENTIALITY SURVIVAL, e.g., 3"></span> years.</p>
+
+<h2>8. Indemnification</h2>
+<p>Contractor indemnifies Company against claims arising from: (a) Contractor's breach of this Agreement, (b) IP infringement by the Work, (c) Contractor's negligence or willful misconduct.</p>
+
+<h2>9. Independent Contractor</h2>
+<p>Contractor is an independent contractor. No employment, partnership, or agency relationship. Contractor controls manner/means of Work; Company controls only results. Contractor responsible for all taxes, insurance, benefits.</p>
+
+<h2>10. General</h2>
+<ul>
+  <li><strong>Governing Law:</strong> <span class="fillable" data-placeholder="STATE/COUNTRY"></span> law.</li>
+  <li><strong>Dispute Resolution:</strong> <span class="fillable" data-placeholder="MEDIATION/ARBITRATION/LITIGATION"></span> in <span class="fillable" data-placeholder="VENUE"></span>.</li>
+  <li><strong>Entire Agreement:</strong> Supersedes all prior agreements.</li>
+  <li><strong>Amendments:</strong> Only in writing signed by both Parties.</li>
+  <li><strong>Severability:</strong> If any provision is unenforceable, the rest remains effective.</li>
+  <li><strong>Force Majeure:</strong> Neither Party liable for delays beyond reasonable control.</li>
+  <li><strong>Notices:</strong> Via email to addresses above; effective on receipt.</li>
+</ul>
+
+<div class="signature-block">
+  <div class="sig-column">
+    <p><strong>COMPANY</strong></p>
+    <p class="sig-line"></p>
+    <p>Signature: ___________________________</p>
+    <p>Name: <span class="fillable" data-placeholder="COMPANY NAME"></span></p>
+    <p>Title: <span class="fillable" data-placeholder="COMPANY AUTHORIZED SIGNER TITLE"></span></p>
+    <p>Date: <span class="fillable" data-placeholder="DATE"></span></p>
+  </div>
+  <div class="sig-column">
+    <p><strong>CONTRACTOR</strong></p>
+    <p class="sig-line"></p>
+    <p>Signature: ___________________________</p>
+    <p>Name: <span class="fillable" data-placeholder="CONTRACTOR NAME"></span></p>
+    <p>Title: <span class="fillable" data-placeholder="CONTRACTOR TITLE"></span></p>
+    <p>Date: <span class="fillable" data-placeholder="DATE"></span></p>
+  </div>
+</div>
+
+<div class="page-break"></div>
+
+<h2>Exhibit A — Scope of Work</h2>
+<table>
+  <thead>
+    <tr>
+      <th style="width:5%">Item</th>
+      <th style="width:40%">Description</th>
+      <th style="width:30%">Deliverable</th>
+      <th style="width:25%">Due Date</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>1</td><td><span class="fillable" data-placeholder="WORK ITEM 1 DESCRIPTION"></span></td><td><span class="fillable" data-placeholder="DELIVERABLE 1"></span></td><td><span class="fillable" data-placeholder="DATE 1"></span></td></tr>
+    <tr><td>2</td><td><span class="fillable" data-placeholder="WORK ITEM 2 DESCRIPTION"></span></td><td><span class="fillable" data-placeholder="DELIVERABLE 2"></span></td><td><span class="fillable" data-placeholder="DATE 2"></span></td></tr>
+    <tr><td>3</td><td><span class="fillable" data-placeholder="WORK ITEM 3 DESCRIPTION"></span></td><td><span class="fillable" data-placeholder="DELIVERABLE 3"></span></td><td><span class="fillable" data-placeholder="DATE 3"></span></td></tr>
+    <tr><td>4</td><td><span class="fillable" data-placeholder="WORK ITEM 4 DESCRIPTION"></span></td><td><span class="fillable" data-placeholder="DELIVERABLE 4"></span></td><td><span class="fillable" data-placeholder="DATE 4"></span></td></tr>
+    <tr><td>5</td><td><span class="fillable" data-placeholder="WORK ITEM 5 DESCRIPTION"></span></td><td><span class="fillable" data-placeholder="DELIVERABLE 5"></span></td><td><span class="fillable" data-placeholder="DATE 5"></span></td></tr>
+  </tbody>
+</table>
+<p style="font-style:italic; color:#666;">*Add rows as needed.</p>
+
+<div class="disclaimer">
+  <strong>Disclaimer:</strong> This template is for educational purposes only and does not constitute legal advice. Consult a qualified attorney for your specific situation.
+</div>
+
+<div class="no-print" style="margin-top:2em; font-size:0.85rem; color:#888; text-align:center;">
+  &copy; 2026 Asdale Dynamics, LLC — MIT License — <a href="https://dylanasdale.github.io" style="color:#888;">dylanasdale.github.io</a>
+</div>
+</body>
+</html>
